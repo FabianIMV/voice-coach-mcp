@@ -10,7 +10,9 @@ All notable changes to this project are documented in this file. The format is b
 
 - `directory-plugin/`: a skill-only plugin for the Claude plugin directory, which accepts local
   MCP servers and non-text files only from Verified organizations. CI checks that its skill
-  matches `skills/voice-coach`.
+  matches `skills/voice-coach`. Its text names the full Voice Coach plugin instead of telling the
+  user how to add the server, which the directory does not allow for a server the plugin does not
+  declare.
 
 ### Changed
 

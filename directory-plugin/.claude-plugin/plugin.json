@@ -2,7 +2,7 @@
   "name": "voice-coach",
   "displayName": "Voice Coach",
   "version": "0.1.1",
-  "description": "Voice-coaching skill for singing, English pronunciation and public speaking. Uses the voice-coach tools that come with the full Voice Coach plugin.",
+  "description": "Voice-coaching skill for singing, English pronunciation and public speaking, with a progress log across sessions.",
   "author": {
     "name": "FabianIMV",
     "url": "https://github.com/FabianIMV"

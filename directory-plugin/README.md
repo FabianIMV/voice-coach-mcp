@@ -1,12 +1,8 @@
-# Voice Coach (skill only)
+# Voice Coach
 
-This folder is the version of the plugin submitted to the Claude plugin directory. It ships only
-the `voice-coach` coaching skill, which runs singing, English pronunciation and public-speaking
-sessions and keeps a progress log.
+A coaching skill for singing, English pronunciation and public speaking.
 
-The skill uses the voice-coach tools (microphone recording and local audio analysis), which come
-with the full Voice Coach plugin. Without them, the skill says the tools are not connected and
-does not make up results.
-
-`skills/voice-coach` is a copy of the repository's `skills/voice-coach`; CI checks that both stay
-identical.
+Each session has one clear focus: a short warm-up with a baseline take, a main exercise, feedback
+based on the measurements (pitch accuracy in cents, phoneme-level pronunciation, pace, pauses and
+filler words), a second take to compare, and a short wrap-up. The skill keeps a progress log so
+the next session picks up where the last one left off.

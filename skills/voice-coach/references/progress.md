@@ -1,7 +1,7 @@
 # Progress log
 
-The log lives in `~/VoiceCoach/progress.md` (or `$VOICE_COACH_DIR/progress.md`). It is used
-through two server tools:
+The log is a markdown file that the voice-coach tools keep in their data folder on the user's
+computer. It is used through two tools:
 
 - `read_progress(entries=5)` at the start: returns the latest sessions as markdown.
 - `log_progress(entry)` at the end: appends a section to the end of the file.

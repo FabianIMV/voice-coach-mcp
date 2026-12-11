@@ -22,6 +22,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- The release workflow attaches its files to a release published from the GitHub web UI instead
+  of failing because that release already exists.
 - The Claude Code plugin starts the server with `uv run --locked`, pinned by `uv.lock` (a PyPI
   version alone is not accepted by the Claude plugin directory).
 - The plugin passes the pronunciation backend and the optional Azure key and region from its

@@ -8,6 +8,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
+- Python 3.13 support, and Windows declared as a supported platform. CI runs the tests on
+  Linux, macOS and Windows with Python 3.12 and 3.13.
 - `.github/repo-metadata.json` and a workflow that applies its description and topics to the
   GitHub repository, using a fine-grained token in the `REPO_ADMIN_TOKEN` secret.
 - README: PyPI version badge.

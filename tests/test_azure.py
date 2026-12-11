@@ -7,7 +7,9 @@ import pytest
 from voice_coach_mcp.errors import UserError
 from voice_coach_mcp.pronunciation.azure import AzureBackend, parse
 
-RESPONSE = json.loads((Path(__file__).parent / "data" / "azure_response.json").read_text())
+RESPONSE = json.loads(
+    (Path(__file__).parent / "data" / "azure_response.json").read_text(encoding="utf-8")
+)
 
 
 def test_parses_words_errors_and_scores():

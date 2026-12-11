@@ -13,7 +13,9 @@ def test_log_and_read(config):
     progress.log(config, "## 2026-10-20 · Singing · Scale\n\n- % within 25 cents: 70")
     r = progress.log(config, "- focus: fillers")  # no title: the date is added
     assert r["total_entries"] == 2
-    assert (config.base_dir / "progress.md").read_text().startswith("# Voice progress")
+    assert (
+        (config.base_dir / "progress.md").read_text(encoding="utf-8").startswith("# Voice progress")
+    )
     read = progress.read(config, entries=1)
     assert read["total_entries"] == 2
     assert len(read["entries"]) == 1

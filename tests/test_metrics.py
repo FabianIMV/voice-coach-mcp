@@ -80,7 +80,9 @@ def test_spanish_fillers(config):
 
 def test_custom_filler_list(config, tmp_path, monkeypatch):
     custom = tmp_path / "fillers.toml"
-    custom.write_text('[en]\nvocalizations = []\nphrases = ["basically"]\nambiguous = []\n')
+    custom.write_text(
+        '[en]\nvocalizations = []\nphrases = ["basically"]\nambiguous = []\n', encoding="utf-8"
+    )
     monkeypatch.setenv("VOICE_COACH_FILLERS", str(custom))
     from voice_coach_mcp.config import load_config
 

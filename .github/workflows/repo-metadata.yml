@@ -1,0 +1,46 @@
+name: Repository metadata
+
+# Applies the description and topics in .github/repo-metadata.json to the GitHub repository.
+# Changing them needs the Administration permission, which the workflow token can't have, so it
+# uses a fine-grained token stored as the REPO_ADMIN_TOKEN secret (Administration: Read and write,
+# on this repository only). Without the secret the job skips with a warning instead of failing.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/repo-metadata.json
+      - .github/workflows/repo-metadata.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repo-metadata
+  cancel-in-progress: true
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Apply description and topics
+        env:
+          ADMIN_TOKEN: ${{ secrets.REPO_ADMIN_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -z "$ADMIN_TOKEN" ]; then
+            echo "::warning::REPO_ADMIN_TOKEN is not set, so the description and topics were not applied."
+            exit 0
+          fi
+          # Read the file at this exact commit with the read-only workflow token.
+          gh api "repos/$GITHUB_REPOSITORY/contents/.github/repo-metadata.json?ref=$GITHUB_SHA" \
+            -H "Accept: application/vnd.github.raw" > metadata.json
+          jq -e '(.description | type == "string") and (.topics | type == "array")' metadata.json > /dev/null
+
+          export GH_TOKEN="$ADMIN_TOKEN"
+          jq '{description}' metadata.json \
+            | gh api -X PATCH "repos/$GITHUB_REPOSITORY" --input - --jq '"Description: " + .description'
+          jq '{names: .topics}' metadata.json \
+            | gh api -X PUT "repos/$GITHUB_REPOSITORY/topics" --input - --jq '"Topics: " + (.names | join(", "))'

@@ -1,0 +1,16 @@
+{
+  "description": "MCP server that gives Claude ears: local pitch, pronunciation and public-speaking analysis so Claude can coach your voice.",
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "voice-coach",
+    "pitch-detection",
+    "pronunciation",
+    "public-speaking",
+    "speech-analysis",
+    "singing",
+    "python"
+  ]
+}

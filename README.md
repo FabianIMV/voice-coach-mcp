@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://github.com/FabianIMV/voice-coach-mcp/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/FabianIMV/voice-coach-mcp/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/FabianIMV/voice-coach-mcp/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
+  <a href="https://pypi.org/project/voice-coach-mcp/"><img alt="PyPI" src="https://img.shields.io/pypi/v/voice-coach-mcp.svg"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-blue.svg">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-server-7c3aed.svg">
 </p>

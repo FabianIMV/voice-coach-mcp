@@ -23,7 +23,7 @@ def test_trims_by_priority_and_saves_details(config, tmp_path):
     assert len(text.encode()) <= config.max_response_bytes
     details = tmp_path / "a.pitch.json"
     assert out["full_details"] == str(details)
-    assert json.loads(details.read_text())["notes"] == items
+    assert json.loads(details.read_text(encoding="utf-8"))["notes"] == items
     shown = out["notes"]
     assert 0 < len(shown) < 100
     assert out["notes_shown"] == f"{len(shown)} of 100"

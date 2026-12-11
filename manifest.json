@@ -79,8 +79,8 @@
     }
   },
   "compatibility": {
-    "platforms": ["darwin", "linux"],
-    "runtimes": { "python": ">=3.12,<3.13" }
+    "platforms": ["darwin", "linux", "win32"],
+    "runtimes": { "python": ">=3.12,<3.14" }
   },
   "keywords": ["voice", "singing", "pitch", "pronunciation", "public speaking", "coach"],
   "license": "MIT"

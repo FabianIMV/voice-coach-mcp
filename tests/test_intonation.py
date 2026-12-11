@@ -119,7 +119,7 @@ def test_many_notes_are_trimmed_and_details_saved(config, tmp_path):
     r = _analyze(config, y, tmp_path)
     assert r["summary"]["notes"] == 40
     assert r["notes_shown"].endswith("of 40")
-    with open(r["full_details"]) as f:
+    with open(r["full_details"], encoding="utf-8") as f:
         assert len(json.load(f)["notes"]) == 40
     worst = max(abs(int(d)) for d in deviations)
     assert max(abs(n["cents"]) for n in r["notes"]) == pytest.approx(worst, abs=3)

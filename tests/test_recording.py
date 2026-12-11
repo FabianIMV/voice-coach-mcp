@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 import soundfile as sf
 
@@ -13,7 +15,7 @@ def test_records_and_resamples_to_16k(config, monkeypatch):
     info = sf.info(r["audio"])
     assert (info.samplerate, info.channels) == (16_000, 1)
     assert info.duration == pytest.approx(2.0, abs=0.01)
-    assert r["audio"].endswith("recordings/test.wav")
+    assert Path(r["audio"]).as_posix().endswith("recordings/test.wav")
     assert r["warnings"] == []
     assert r["confidence"]["level"] == "high"
     assert r["levels"]["peak_dbfs"] == pytest.approx(-10.5, abs=0.5)

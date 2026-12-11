@@ -8,6 +8,9 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
+- `.github/repo-metadata.json` and a workflow that applies its description and topics to the
+  GitHub repository, using a fine-grained token in the `REPO_ADMIN_TOKEN` secret.
+- README: PyPI version badge.
 - `directory-plugin/`: a skill-only plugin for the Claude plugin directory, which accepts local
   MCP servers and non-text files only from Verified organizations. CI checks that its skill
   matches `skills/voice-coach`. It has no README and no install, command or address text, which

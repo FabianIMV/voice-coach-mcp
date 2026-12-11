@@ -18,7 +18,7 @@
   <a href="https://mcprush.com/to/voice-coach-mcp?ref=badge"><img alt="Voice Coach MCP server" src="https://mcprush.com/badge/voice-coach-mcp/card.svg"></a>
 </p>
 
-<!-- mcp-name: io.github.FabianIMV/voice-coach-mcp -->
+<!-- mcp-name: io.github.fabianimv/voice-coach-mcp -->
 
 Claude cannot process audio. This server records from your microphone, analyzes the audio
 **on your computer**, and returns compact measurements that Claude turns into concrete coaching:

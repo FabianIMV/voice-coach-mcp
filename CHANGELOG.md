@@ -6,6 +6,18 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.1.2.post1] - 2026-12-11
+
+### Changed
+
+- The MCP Registry name is now `io.github.fabianimv/voice-coach-mcp`, in lowercase. The
+  registry only lets this repository publish under `io.github.fabianimv/*`, so 0.1.2 could not
+  be published under `io.github.FabianIMV/voice-coach-mcp`, whose entry stays at 0.1.1. This
+  PyPI post-release carries the new name in its README; the server and the registry version stay
+  0.1.2.
+- The release workflow accepts a PyPI post-release tag such as `v0.1.2.post1`: the manifests keep
+  the base version and only the PyPI package uses the full one.
+
 ## [0.1.2] - 2026-12-11
 
 ### Added
@@ -63,7 +75,8 @@ All notable changes to this project are documented in this file. The format is b
 - Distribution as a PyPI package, a Claude Code plugin marketplace, a Claude Desktop extension
   (`.mcpb`) and an MCP Registry entry.
 
-[Unreleased]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.2.post1...HEAD
+[0.1.2.post1]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.2...v0.1.2.post1
 [0.1.2]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/FabianIMV/voice-coach-mcp/releases/tag/v0.1.0

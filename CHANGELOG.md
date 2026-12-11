@@ -6,13 +6,15 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-11
+
 ### Added
 
 - Python 3.13 support, and Windows declared as a supported platform. CI runs the tests on
   Linux, macOS and Windows with Python 3.12 and 3.13.
 - `.github/repo-metadata.json` and a workflow that applies its description and topics to the
   GitHub repository, using a fine-grained token in the `REPO_ADMIN_TOKEN` secret.
-- README: PyPI version badge.
+- README: PyPI version badge and mcprush badge.
 - `directory-plugin/`: a skill-only plugin for the Claude plugin directory, which accepts local
   MCP servers and non-text files only from Verified organizations. CI checks that its skill
   matches `skills/voice-coach`. It has no README and no install, command or address text, which
@@ -59,6 +61,7 @@ All notable changes to this project are documented in this file. The format is b
 - Distribution as a PyPI package, a Claude Code plugin marketplace, a Claude Desktop extension
   (`.mcpb`) and an MCP Registry entry.
 
-[Unreleased]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/FabianIMV/voice-coach-mcp/releases/tag/v0.1.0

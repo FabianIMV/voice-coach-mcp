@@ -9,6 +9,9 @@
   },
   "homepage": "https://github.com/FabianIMV/voice-coach-mcp",
   "repository": "https://github.com/FabianIMV/voice-coach-mcp",
+  "documentationUrl": "https://github.com/FabianIMV/voice-coach-mcp#install",
+  "supportUrl": "https://github.com/FabianIMV/voice-coach-mcp/issues",
+  "privacyPolicyUrl": "https://github.com/FabianIMV/voice-coach-mcp#privacy-and-network-access",
   "license": "MIT",
   "keywords": [
     "voice",

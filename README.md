@@ -234,6 +234,10 @@ Everything the plugin runs, writes and downloads:
   `AZURE_SPEECH_REGION` does `assess_pronunciation` send that audio and the expected text to
   Azure Speech in your region. In the Claude Code plugin these three values come from the
   plugin's settings (the key is stored as a secret), not from your shell environment.
+- **Retention**: recordings, analysis files and the progress log stay on your computer until you
+  delete them; delete the folder to remove everything. Downloaded models stay in the local
+  Hugging Face cache. The plugin keeps no data anywhere else; audio sent to Azure (only if you
+  enable it) is handled under your own Azure account's terms.
 
 ## Configuration
 

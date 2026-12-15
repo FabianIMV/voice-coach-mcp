@@ -19,10 +19,13 @@ jobs:
       - name: Check that every manifest matches the tag
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
+          # A PyPI post-release (0.1.2.post1) repackages a release without changing the server,
+          # so the manifests and the registry entry keep the base version (0.1.2).
+          BASE="${VERSION%%.post*}"
           for file in manifest.json server.json .claude-plugin/plugin.json directory-plugin/.claude-plugin/plugin.json; do
-            test "$(jq -r .version "$file")" = "$VERSION" || { echo "::error::$file is not $VERSION"; exit 1; }
+            test "$(jq -r .version "$file")" = "$BASE" || { echo "::error::$file is not $BASE"; exit 1; }
           done
-          test "$(jq -r '.packages[0].version' server.json)" = "$VERSION"
+          test "$(jq -r '.packages[0].version' server.json)" = "$VERSION" || { echo "::error::server.json package is not $VERSION"; exit 1; }
           grep -q "^version = \"$VERSION\"" pyproject.toml || { echo "::error::pyproject.toml is not $VERSION"; exit 1; }
           grep -q "__version__ = \"$VERSION\"" src/voice_coach_mcp/__init__.py || { echo "::error::__init__.py is not $VERSION"; exit 1; }
       - name: Build the Python package

@@ -60,7 +60,8 @@ Or, inside a session: `/plugin install voice-coach --marketplace FabianIMV/voice
 
 The Claude plugin directory lists a skill-only version ([`directory-plugin/`](directory-plugin/)):
 the directory accepts local MCP servers only from Verified organizations. If you installed that
-one, add the server with the manual command below.
+one, add the server with the manual command below; without it, the skill runs guided practice
+(exercises and feedback from what you hear and report, with no measurements).
 
 The first start installs the Python dependencies with uv, which can take a minute or two (the
 models download later, on first use). If `/mcp` shows `voice-coach` as failed right after

@@ -6,6 +6,12 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Added
+
+- Guided practice in the skill (`references/guided-practice.md`): when the voice-coach tools
+  are not available, it still runs a session with warm-ups, exercises and feedback built on what
+  the user hears and reports, without inventing measurements.
+
 ## [0.1.2] - 2026-12-11
 
 ### Added

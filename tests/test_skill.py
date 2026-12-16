@@ -30,7 +30,7 @@ def test_frontmatter():
 def test_reference_links_exist():
     text = (SKILL / "SKILL.md").read_text(encoding="utf-8")
     links = re.findall(r"\]\((references/[^)]+)\)", text)
-    assert len(set(links)) == 5
+    assert len(set(links)) == 6
     for link in links:
         assert (SKILL / link).is_file(), link
 

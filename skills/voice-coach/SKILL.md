@@ -1,6 +1,6 @@
 ---
 name: voice-coach
-description: Runs voice-coaching sessions for singing (pitch accuracy), English pronunciation and public speaking with the voice-coach MCP server tools (record_audio, analyze_pitch, assess_pronunciation, speech_metrics, transcribe) and keeps a progress log in a local markdown file. Use it when the user wants to practice singing, sing in tune, improve their English pronunciation, speak in public, cut filler words, or review their voice progress.
+description: Runs voice-coaching sessions for singing (pitch accuracy), English pronunciation and public speaking with the voice-coach MCP server tools (record_audio, analyze_pitch, assess_pronunciation, speech_metrics, transcribe) and keeps a progress log in a local markdown file. Use it when the user wants to practice singing, sing in tune, improve their English pronunciation, speak in public, cut filler words, or review their voice progress. Without the tools it runs guided practice from what the user hears and reports.
 ---
 
 # Voice coach
@@ -11,9 +11,10 @@ problem, and progress tracking across sessions. Always reply in the user's langu
 
 ## Before starting
 
-1. Check that the tools exist (`record_audio`, `analyze_pitch`, …). If they do not, tell the user
-   that the voice-coach tools are not available in this session and never make up results.
-2. Call `read_progress` (last 5 sessions by default). If there are previous sessions, pick up the
+1. Check that the tools exist (`record_audio`, `analyze_pitch`, …). If they do not, run guided
+   practice instead: [references/guided-practice.md](references/guided-practice.md). Never make up
+   results.
+2. With the tools, call `read_progress` (last 5 sessions by default). If there are previous sessions, pick up the
    "next focus" of the latest one and mention it in one line.
 3. Ask only what is essential: mode (singing, pronunciation or speaking), level and goal. If the
    user already said it, do not ask again.

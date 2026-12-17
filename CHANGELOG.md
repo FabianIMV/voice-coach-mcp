@@ -12,7 +12,9 @@ All notable changes to this project are documented in this file. The format is b
 
 - Guided practice in the skill (`references/guided-practice.md`): when the voice-coach tools
   are not available, it still runs a session with warm-ups, exercises and feedback built on what
-  the user hears and reports, without inventing measurements.
+  the user hears and reports, without inventing measurements. The skill text describes the
+  measuring tools as optional tools of the session, so the directory version doesn't read as
+  asking for an undeclared server.
 
 ### Changed
 

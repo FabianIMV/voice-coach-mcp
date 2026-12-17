@@ -59,6 +59,12 @@ def piper(text: str, path: Path) -> Path:
             "piper",
             "-m",
             str(_piper_voice()),
+            # No sampling noise: the same text always gives the same audio, so the model tests
+            # don't pass or fail depending on the run.
+            "--noise-scale",
+            "0",
+            "--noise-w-scale",
+            "0",
             "-f",
             str(raw),
         ],

@@ -41,7 +41,9 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:
 ## Releasing
 
 1. Bump the version in `pyproject.toml`, `src/voice_coach_mcp/__init__.py`, `manifest.json`,
-   `server.json` and `.claude-plugin/plugin.json`, and move the changelog entries under the new version.
+   `server.json`, `.claude-plugin/plugin.json` and `directory-plugin/.claude-plugin/plugin.json`, and
+   move the changelog entries under the new version. Users who already installed a plugin keep
+   their cached copy until its version changes, so release whenever the skill changes.
 2. Tag `vX.Y.Z` and push the tag: the `release` workflow builds and publishes the package to
    PyPI, builds the `.mcpb` and the skill zip, and attaches them to a GitHub release.
 3. Run `mcp-publisher publish` to update the MCP Registry entry.

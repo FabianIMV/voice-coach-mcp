@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.FabianIMV/voice-coach-mcp",
+  "name": "io.github.fabianimv/voice-coach-mcp",
   "title": "Voice Coach",
   "description": "Gives Claude ears: local pitch, pronunciation and public-speaking analysis for voice coaching.",
   "repository": {
     "url": "https://github.com/FabianIMV/voice-coach-mcp",
     "source": "github"
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "voice-coach-mcp",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "runtimeHint": "uvx",
       "transport": { "type": "stdio" },
       "environmentVariables": [

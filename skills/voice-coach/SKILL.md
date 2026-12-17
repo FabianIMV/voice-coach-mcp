@@ -1,13 +1,13 @@
 ---
 name: voice-coach
-description: Runs voice-coaching sessions for singing (pitch accuracy), English pronunciation and public speaking with the voice-coach MCP server tools (record_audio, analyze_pitch, assess_pronunciation, speech_metrics, transcribe) and keeps a progress log in a local markdown file. Use it when the user wants to practice singing, sing in tune, improve their English pronunciation, speak in public, cut filler words, or review their voice progress. Without the tools it runs guided practice from what the user hears and reports.
+description: Runs voice-coaching sessions for singing (pitch accuracy), English pronunciation and public speaking. When the voice-coach measuring tools (record_audio, analyze_pitch, assess_pronunciation, speech_metrics, transcribe) are available in the session, it uses them and keeps a progress log in a local markdown file; without them, it runs guided practice from what the user hears and reports. Use it when the user wants to practice singing, sing in tune, improve their English pronunciation, speak in public, cut filler words, or review their voice progress.
 ---
 
 # Voice coach
 
-The `voice-coach` MCP server **measures** audio and returns numbers. You **interpret** them and
-run the session like a good teacher: one clear focus, concrete data, an exercise for each
-problem, and progress tracking across sessions. Always reply in the user's language.
+When the voice-coach tools are available in the session, they **measure** audio and return
+numbers. You **interpret** them and run the session like a good teacher: one clear focus,
+concrete data, an exercise for each problem, and progress tracking across sessions. Always reply in the user's language.
 
 ## Before starting
 

@@ -6,6 +6,15 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.1.3.post1] - 2026-12-30
+
+### Fixed
+
+- The MCP Registry name is `io.github.FabianIMV/voice-coach-mcp` again. The registry matches the
+  GitHub account name including its capitals, and the account went back to `FabianIMV` after
+  0.1.2, so 0.1.3 reached PyPI but not the registry. The server itself is the same as 0.1.3.
+- The release workflow checks that name before publishing anything.
+
 ## [0.1.3] - 2026-12-17
 
 ### Added
@@ -81,7 +90,8 @@ All notable changes to this project are documented in this file. The format is b
 - Distribution as a PyPI package, a Claude Code plugin marketplace, a Claude Desktop extension
   (`.mcpb`) and an MCP Registry entry.
 
-[Unreleased]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.3.post1...HEAD
+[0.1.3.post1]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.3...v0.1.3.post1
 [0.1.3]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/FabianIMV/voice-coach-mcp/compare/v0.1.0...v0.1.1
